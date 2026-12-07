@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "source": "SEC EDGAR \u2014 10-K (US filers) and 20-F (foreign filers)",
   "methodology": "For each pharma, pull the latest 10-K (US) or 20-F (foreign) from SEC EDGAR. Parse the HTML with BeautifulSoup, expanding <td rowspan='N'> attributes so each row of the pipeline table becomes a fully-populated (Compound, Indication, Status, Developments) tuple. This captures the 'one drug \u2192 multiple indications' structure that companies use in 10-K pipeline disclosures. 4 of 20 pharmas (Roche, Bayer, Daiichi, Boehringer) do not file with SEC \u2014 they remain manually curated. Latest interim filing (10-Q or 6-K) is referenced.",
   "companies": [
@@ -672,9 +672,9 @@
           "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231x20f.htm"
         },
         "6-K": {
-          "filing_date": "2026-11-25",
-          "accession": "0001654954-26-010111",
-          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010111/a6378e.htm"
+          "filing_date": "2026-12-01",
+          "accession": "0001654954-26-010269",
+          "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010269/a2870f.htm"
         }
       },
       "pipeline": [
@@ -1307,9 +1307,9 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm"
         },
         "6-K": {
-          "filing_date": "2026-11-30",
-          "accession": "0001654954-26-010209",
-          "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010209/a0405f.htm"
+          "filing_date": "2026-12-07",
+          "accession": "0001654954-26-010394",
+          "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010394/a2364g.htm"
         }
       },
       "pipeline": [
@@ -1802,9 +1802,9 @@
           "url": "https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm"
         },
         "6-K": {
-          "filing_date": "2026-11-30",
-          "accession": "0001171843-26-007766",
-          "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007766/f6k_113026.htm"
+          "filing_date": "2026-12-07",
+          "accession": "0001171843-26-007931",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/f6k_120726.htm"
         }
       },
       "pipeline": [],
@@ -1824,9 +1824,9 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm"
         },
         "6-K": {
-          "filing_date": "2026-11-30",
-          "accession": "0001395064-26-000351",
-          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000351/form6k_113026.htm"
+          "filing_date": "2026-12-01",
+          "accession": "0001395064-26-000353",
+          "url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000353/form6k_120126.htm"
         }
       },
       "pipeline": [
